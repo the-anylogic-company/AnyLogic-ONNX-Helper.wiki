@@ -38,7 +38,7 @@ If you need a version of the library to be re-exported to be compatible in your 
 
   - ⚠ **Doing this process to any model has a chance of corrupting it (hence the backup step)**
 
-  ![image](https://user-images.githubusercontent.com/40703071/235229062-ed9bf383-19f5-47d5-8663-4dfe50bcb933.png)
+  ![image](images/235229062-ed9bf383-19f5-47d5-8663-4dfe50bcb933.png)
 
 3. Export the library by....
 
@@ -46,7 +46,7 @@ If you need a version of the library to be re-exported to be compatible in your 
 
    2. Ensure it's exporting to the **`build` folder** and that you **do not** add it to the palette
   
-   ![image](https://user-images.githubusercontent.com/40703071/235231789-9a2a63bf-4912-42f9-9bae-0212c555cced.png)
+   ![image](images/235231789-9a2a63bf-4912-42f9-9bae-0212c555cced.png)
 
 4. Navigate to the `build` folder in your file explorer. You should see two folders ("doc" and "lib") and two files ("merge_libs.py" and "OnnxHelperLibrary.jar").
 

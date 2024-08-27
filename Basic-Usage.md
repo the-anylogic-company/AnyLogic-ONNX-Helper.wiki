@@ -39,7 +39,7 @@ _Outputs:_
 
 The following shows two depictions of an ONNX file for this scenario, depending on where you view it:
 
-![Division ONNX file in AnyLogic and Netron](https://user-images.githubusercontent.com/40703071/165156642-bcfd0e3c-b4e0-4842-83f0-1ed1894cf718.jpg)
+![Division ONNX file in AnyLogic and Netron](images/165156642-bcfd0e3c-b4e0-4842-83f0-1ed1894cf718.jpg)
 
 ------
 
