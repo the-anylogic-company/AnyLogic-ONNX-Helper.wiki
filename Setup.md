@@ -2,7 +2,7 @@
 
 Before you can start requesting predictions from your ONNX models, you'll need to first install the library to your AnyLogic environment:
 
-1. Download the latest version of this library from the [releases page](https://github.com/t-wolfeadam/AnyLogic-ONNX-Helper/releases).
+1. Download the latest version of this library from the [releases page](https://github.com/the-anylogic-company/AnyLogic-ONNX-Helper/releases).
 
 2. Move the provided jar file to a location where it won't be accidentally deleted or moved. 
 

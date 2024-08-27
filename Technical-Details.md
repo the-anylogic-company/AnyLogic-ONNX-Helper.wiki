@@ -16,7 +16,7 @@ Finally, re-export the library by following the steps below.
 
 If you need a version of the library to be re-exported to be compatible in your desired environment, it will need to be rebuilt. Fortunately, this process is relatively simple. The following steps explain the process very verbosely:
 
-1. Download the source of this model (from the "Code" dropdown in the main page of this repo, or by the following link: [direct zip download](https://github.com/t-wolfeadam/AnyLogic-ONNX-Helper/archive/refs/heads/main.zip))
+1. Download the source of this model (from the "Code" dropdown in the main page of this repo, or by the following link: [direct zip download](https://github.com/the-anylogic-company/AnyLogic-ONNX-Helper/archive/refs/heads/main.zip))
 
 2. Open the Helper model's "alp" file in your version of AnyLogic
 
